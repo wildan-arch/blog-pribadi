@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tentang — Catatan Pamungkas</title>
+    <meta
+      name="description"
+      content="Halo, saya Wildan Fajar Pamungkas. Mahasiswa informatika yang mencatat proses belajar coding, error, dan cara memperbaikinya."
+    />
+
+    <!-- Anti-FOUC: set tema sebelum render -->
+    <script>
+      (function () {
+        var t = localStorage.getItem("blog_theme_preference");
+        if (!t) {
+          t = matchMedia("(prefers-color-scheme: dark)").matches
+            ? "dark"
+            : "light";
+        }
+        if (t === "dark") document.documentElement.classList.add("dark");
+      })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="container-header">
+      <div class="brand">
+        <a href="index.html" class="brand-logo">Pamungkas</a>
+      </div>
+
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <button
+          class="hamburger-menu"
+          aria-label="Buka menu"
+          aria-expanded="false"
+          aria-controls="nav-list"
+        >
+          <i data-lucide="menu"></i>
+        </button>
+        <ul class="nav-list" id="nav-list">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="about.html" class="active">Tentang</a></li>
+        </ul>
+        <button
+          id="themeToggle"
+          class="theme-toggle"
+          type="button"
+          aria-label="Ubah tema gelap atau terang"
+          title="Ganti tema"
+        >
+          🌙 Gelap
+        </button>
+      </nav>
+    </header>
+
+    <main class="container container-root">
+      <article class="post-article about-page">
+        <a href="index.html" class="back-link">
+          <i data-lucide="arrow-left"></i>
+          Kembali ke Beranda
+        </a>
+
+        <header class="post-header">
+          <h1 class="post-title">Halo, saya Wildan</h1>
+          <p class="post-excerpt">
+            Mahasiswa informatika yang sedang belajar web, mencatat setiap error
+            yang ditemui, dan menuliskan cara memperbaikinya supaya tidak
+            terulang.
+          </p>
+        </header>
+
+        <figure class="about-photo">
+          <img
+            src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=80"
+            alt="Potret penulis (foto sementara dari Unsplash)"
+            loading="lazy"
+          />
+          <figcaption>
+            Foto sementara dari Unsplash — akan diganti nanti.
+          </figcaption>
+        </figure>
+
+        <div class="post-content">
+          <h2>Tentang singkat</h2>
+          <p>
+            Saya <strong>Wildan Fajar Pamungkas</strong>, biasa dipanggil Wildan
+            atau Pamungkas. Saat ini saya menempuh kuliah di jurusan Informatika
+            dan baru mulai belajar pengembangan web sejak semester 3.
+          </p>
+          <p>
+            Di sini saya bukan mengajar, tapi sekadar berbagi catatan. Kalau ada
+            yang bermanfaat, silakan dipakai. Kalau ada yang salah, kabari saja.
+          </p>
+
+          <h2>Yang sedang saya pelajari</h2>
+          <ul>
+            <li>HTML, CSS, dan JavaScript dasar</li>
+            <li>Markdown untuk menulis catatan dan artikel</li>
+            <li>Kasus-kasus kecil dari materi dan tugas kampus</li>
+          </ul>
+
+          <h2>Kenapa blog ini ada</h2>
+          <p>
+            Awalnya cuma karena lupa. Beberapa error pernah saya temui lebih
+            dari sekali, dan tiap kali harus mencari ulang solusinya. Jadi saya
+            putuskan untuk mendokumentasikannya di sini: mencatat error, apa
+            penyebabnya, dan bagaimana cara saya memperbaikinya.
+          </p>
+          <p>
+            Semoga catatan ini berguna untuk saya sendiri, dan siapa tahu juga
+            untuk orang lain yang sedang belajar hal yang sama.
+          </p>
+
+          <h2>Portofolio</h2>
+          <p>
+            Portofolio pribadi sedang disiapkan. Sementara ini, proyek dan
+            latihan yang saya kerjakan akan saya tautkan di
+            <a href="#" aria-disabled="true">halaman portofolio (segera)</a>.
+          </p>
+
+          <h2>Kontak</h2>
+          <p>
+            Mau menyapa, bertanya, atau memberi koreksi? Kirim pesan lewat
+            formulir di bawah atau langsung ke
+            <a href="mailto:email@example.com">email@example.com</a> (alamat
+            masih menyusul).
+          </p>
+
+          <form class="contact-form" action="#" method="post">
+            <label for="contact-name">Nama</label>
+            <input
+              type="text"
+              id="contact-name"
+              name="name"
+              placeholder="Nama kamu"
+              required
+            />
+
+            <label for="contact-email">Email</label>
+            <input
+              type="email"
+              id="contact-email"
+              name="email"
+              placeholder="nama@email.com"
+              required
+            />
+
+            <label for="contact-message">Pesan</label>
+            <textarea
+              id="contact-message"
+              name="message"
+              rows="4"
+              placeholder="Tulis pesanmu di sini..."
+              required
+            ></textarea>
+
+            <button type="submit" class="filter-btn active">Kirim pesan</button>
+            <p class="form-note">
+              Formulir ini belum terhubung ke layanan apa pun. Untuk sementara,
+              gunakan tautan email di atas.
+            </p>
+          </form>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer" aria-label="Footer situs">
+      <p>
+        &copy; <span id="currentYear">2025</span> Pamungkas Wildan. Dibangun
+        dengan HTML, CSS &amp; Vanilla JS.
+      </p>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

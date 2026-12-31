@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Membaca Artikel — Catatan Pamungkas</title>
+    <meta
+      name="description"
+      content="Baca artikel lengkap di Catatan Pamungkas — blog pribadi dan digital garden."
+    />
+
+    <!-- Anti-FOUC: set tema sebelum render -->
+    <script>
+      (function () {
+        var t = localStorage.getItem("blog_theme_preference");
+        if (!t) {
+          t = matchMedia("(prefers-color-scheme: dark)").matches
+            ? "dark"
+            : "light";
+        }
+        if (t === "dark") document.documentElement.classList.add("dark");
+      })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="container container-post">
+      <article id="postArticle" class="post-article" aria-live="polite">
+        <p class="post-loading">Memuat artikel...</p>
+      </article>
+    </main>
+
+    <footer class="site-footer" aria-label="Footer situs">
+      <p>
+        &copy; <span id="currentYear">2025</span> Pamungkas Wildan. Dibangun
+        dengan HTML, CSS &amp; Vanilla JS.
+      </p>
+    </footer>
+
+    <!-- ICONS DARI LUCIDE -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <!-- Hanya data.js + post.js (JANGAN muat app.js di sini) -->
+    <script src="js/data.js"></script>
+    <script src="js/post.js"></script>
+  </body>
+</html>

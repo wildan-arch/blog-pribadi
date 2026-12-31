@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catatan Pamungkas — Blog & Digital Garden</title>
+    <meta
+      name="description"
+      content="Ruang catatan belajar coding, artikel informatif, dan portofolio tulisan berbasis Markdown dengan mode terang/gelap yang nyaman dibaca."
+    />
+    <meta
+      property="og:title"
+      content="Catatan Pamungkas — Blog & Digital Garden"
+    />
+    <meta
+      property="og:description"
+      content="Ruang catatan belajar coding, artikel informatif, dan portofolio tulisan berbasis Markdown dengan mode terang/gelap yang nyaman dibaca."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Anti-FOUC: set tema sebelum render -->
+    <script>
+      (function () {
+        var t = localStorage.getItem("blog_theme_preference");
+        if (!t) {
+          t = matchMedia("(prefers-color-scheme: dark)").matches
+            ? "dark"
+            : "light";
+        }
+        if (t === "dark") document.documentElement.classList.add("dark");
+      })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="container-header">
+      <div class="brand">
+        <a href="index.html" class="brand-logo">Pamungkas</a>
+      </div>
+
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <button
+          class="hamburger-menu"
+          aria-label="Buka menu"
+          aria-expanded="false"
+          aria-controls="nav-list"
+        >
+          <i data-lucide="menu"></i>
+        </button>
+        <ul class="nav-list" id="nav-list">
+          <li><a href="#beranda" class="active beranda-halaman">Beranda</a></li>
+          <li><a href="about.html">Tentang</a></li>
+        </ul>
+        <button
+          id="themeToggle"
+          class="theme-toggle"
+          type="button"
+          aria-label="Ubah tema gelap atau terang"
+          title="Ganti tema"
+        >
+         
+        </button>
+      </nav>
+    </header>
+
+    <main class="container container-root">
+      <!-- HERO START -->
+      <section class="hero" id="beranda">
+        <h1>Catatan Pamungkas</h1>
+        <p>
+          Ruang blog pribadi dan digital garden tempat saya merangkum catatan
+          belajar coding, menulis artikel informatif seputar pengembangan web,
+          serta merawat portofolio tulisan yang tumbuh perlahan.
+        </p>
+      </section>
+      <!-- HERO END -->
+
+      <!-- FILTER & PENCARIAN START -->
+      <section
+        class="controls-section"
+        aria-label="Pencarian dan filter artikel"
+      >
+        <div
+          class="filter-group"
+          id="categoryFilters"
+          role="group"
+          aria-label="Filter kategori"
+        >
+          <button
+            class="filter-btn active"
+            type="button"
+            data-category="Semua"
+            aria-pressed="true"
+          >
+            Semua
+          </button>
+          <button
+            class="filter-btn"
+            type="button"
+            data-category="Coding"
+            aria-pressed="false"
+          >
+            Coding
+          </button>
+          <button
+            class="filter-btn"
+            type="button"
+            data-category="Catatan Belajar"
+            aria-pressed="false"
+          >
+            Catatan Belajar
+          </button>
+          <button
+            class="filter-btn"
+            type="button"
+            data-category="Catatan Belajar"
+            aria-pressed="false"
+          >
+            Tips
+          </button>
+        </div>
+
+        <input
+          type="search"
+          id="searchInput"
+          name="q"
+          class="search-input"
+          placeholder="Cari judul artikel..."
+          aria-label="Cari judul artikel"
+          autocomplete="off"
+        />
+      </section>
+      <!-- FILTER & PENCARIAN END -->
+
+      <!-- DAFTAR ARTIKEL START -->
+      <section class="feed-section" aria-labelledby="feed-heading">
+        <div class="feed-header">
+          <h2 id="feed-heading" class="feed-heading">Tulisan Terbaru</h2>
+          <p
+            id="articleCount"
+            class="feed-count tabular-nums"
+            aria-live="polite"
+          >
+            Memuat artikel...
+          </p>
+        </div>
+
+        <div id="articleFeed"></div>
+      </section>
+      <!-- DAFTAR ARTIKEL END -->
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer" aria-label="Footer situs">
+      <p>
+        &copy; <span id="currentYear">2025</span> Pamungkas Wildan. Dibangun
+        dengan HTML, CSS &amp; Vanilla JS.
+      </p>
+    </footer>
+
+    <!-- ICONS DARI LUCIDE -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+      lucide.createIcons();
+    </script>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
