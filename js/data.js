@@ -396,10 +396,22 @@ const ARTICLES = [
     title: "Panduan Belajar markdown",
     date: "2026-12-31",
     category: "Catatan Belajar",
-    excerpt:
-      "Panduan Markdown pamungkas",
+    excerpt: "Panduan Markdown pamungkas",
     image:
       "https://images.unsplash.com/photo-1628258334105-2a0b3d6efee1?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D ",
     file: "artikel/panduan-lengkap-markdown.md",
+  },
+  {
+    id: 13,
+    slug: "slr-sistem-informasi-obat-digital-lansia",
+    title:
+      "Analisis Kebutuhan dan Tantangan Sistem Informasi Obat Digital bagi Pasien Lanjut Usia serta Pendamping: Systematic Literature Review",
+    date: "2026-12-31",
+    category: "Catatan Belajar",
+    excerpt:
+      "Dokumentasi penyusunan artikel ilmiah menggunakan metode Systematic Literature Review (SLR) dan alur PRISMA untuk memetakan solusi informasi obat digital bagi lansia.",
+    image:
+      "https://images.unsplash.com/photo-1628258334105-2a0b3d6efee1?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D ",
+    file: "artikel/artikel-slr.md",
   },
 ];
