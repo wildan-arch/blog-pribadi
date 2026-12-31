@@ -411,7 +411,7 @@ const ARTICLES = [
     excerpt:
       "Dokumentasi penyusunan artikel ilmiah menggunakan metode Systematic Literature Review (SLR) dan alur PRISMA untuk memetakan solusi informasi obat digital bagi lansia.",
     image:
-      "https://images.unsplash.com/photo-1628258334105-2a0b3d6efee1?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D ",
-    file: "artikel/artikel-slr.md",
+      "https://images.unsplash.com/photo-1455390582262-044cdead277a?q=80&w=773&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    file: "artikel/slr-sistem-informasi-obat-lansia.md",
   },
 ];
